@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+deep-sort-realtime
+sqlalchemy
+psycopg2-binary
+python-dotenv
+easyocr

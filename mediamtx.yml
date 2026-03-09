@@ -1,0 +1,17 @@
+
+paths:
+  all:
+    # Allow any path to be published
+    source: publisher
+
+  mainstream:
+    # Replace with your actual Reolink credentials and IP
+    source: rtsp://admin:2026%40kgirs@192.168.0.234:554/h264Preview_01_sub
+
+  phone:
+    # Optional: explicitly define the phone path if needed
+    source: publisher
+
+  processed:
+    # Optional: explicitly define the processed path if needed
+    source: publisher
